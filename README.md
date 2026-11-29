@@ -21,11 +21,11 @@ Transformo dados operacionais e industriais em indicadores estratégicos e decis
 
 ### 🛠️ Principais Ferramentas:
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="SQL" height="45" width="45" src="https://img.icons8.com/color/96/sql.png">
-  <img align="center" alt="Power BI" height="45" width="45" src="https://img.icons8.com/color/96/power-bi.png">
+<div style="display: inline_block"><br>  
+  <img align="center" alt="SQL" height="40" width="40" src="https://github.com/BruceFonseca/ferramentas/blob/main/logo.png?raw=true">
+  <img align="center" alt="Power BI" height="40" width="40" src="https://github.com/BruceFonseca/ferramentas/blob/main/1200px-New_Power_BI_Logo.svg.png?raw=true">
   <img align="center" alt="Excel" height="45" width="45" src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png">
+  <img align="center" alt="Python" height="40" width="40" src="https://github.com/BruceFonseca/ferramentas/blob/main/Python-logo-notext.svg.png?raw=true">
 </div>
 
 ---
