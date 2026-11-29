@@ -57,7 +57,7 @@ Transformo dados operacionais e industriais em indicadores estratégicos e decis
 ### * 📊 Análise - BikeStore
 
 
-<img align="right" width="500" src="https://github.com/VictorNeves25/BikeStore---Portfolio/blob/main/Imagens/Captura%20de%20tela%202026-11-28%20205343.png?raw=true">
+<img align="right" width="500" src="https://github.com/VictorNeves25/BikeStore---Portfolio/blob/main/Imagens/1.png">
 Projeto desenvolvido para análise de desempenho de vendas da empresa BikeStore, utilizando SQL para exploração e consulta do banco de dados, Excel para levantamento e validação das tabelas e Power BI para visualização dos resultados.
 <br>
 <br>
